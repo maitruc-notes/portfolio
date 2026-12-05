@@ -6,6 +6,7 @@ import Loader from "./components/Loader";
 
 const Home = lazy(() => import("./pages/Home"));
 const About = lazy(() => import("./pages/About"));
+const Contact = lazy(() => import("./pages/Contact"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 
 const App = () => {
@@ -27,7 +28,13 @@ const App = () => {
         <Suspense fallback={<Loader />}>
           <Routes>
             <Route path="/" element={<Home />} />
+            <Route path="/home" element={<Home />} />
+            <Route path="/portfolio" element={<Home />} />
+            <Route path="/portfolio/home" element={<Home />} />
             <Route path="/about" element={<About />} />
+            <Route path="/porfolio/about" element={<About />} />
+            <Route path="/contact" element={<Contact />} />
+            <Route path="/porfolio/contact" element={<Contact />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </Suspense>

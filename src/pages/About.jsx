@@ -17,14 +17,6 @@ const images = Object.values(profileModules);
 const profileImage = images.length > 0 ? images[0] : null;
 
 function About() {
-  const handleClick = () => {
-    const email = data.AboutEmail;
-    const subject = data.AboutEmailSubject;
-    const emailLink = document.createElement("a");
-    emailLink.href = `mailto:${email}?subject=${encodeURIComponent(subject)}`;
-    emailLink.click();
-  };
-
   return (
     <div className={AboutCSS.container}>
       <Header />
@@ -39,12 +31,10 @@ function About() {
           )}
         </div>
         <div className={AboutCSS.textWrapper}>
-          <h1>{data.AboutHeading}</h1>
-          <p>{data.AboutTextParagraph1}</p>
-          <p>{data.AboutTextParagraph2}</p>
-          <button onClick={handleClick} className={AboutCSS.contactButton}>
-            {data.AboutButtonText}
-          </button>
+          <h1>bio</h1>
+          <p>{data.Bio}</p>
+          <h1>statement</h1>
+          <p>{data.Statement}</p>
         </div>
       </div>
       <Footer />

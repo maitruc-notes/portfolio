@@ -1,15 +1,13 @@
 const Data = {
-  WebsiteTitle: "Portfolio | Artists",
-  HeaderTitle: "Artist's Portfolio",
-  FooterText: "© 2024 Artist's Portfolio. All rights reserved.",
-  AboutEmail: "Your Email Address",
-  AboutEmailSubject: "Subject of the Email",
-  AboutHeading: "About Me",
-  AboutTextParagraph1:
-    "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed doeiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enimad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
-  AboutTextParagraph2:
-    " Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
-  AboutButtonText: "Say Hey!",
+  WebsiteTitle: "mai trúc's art space",
+  HeaderTitle: "mai trúc's art space",
+  FooterText: "All works are licensed under CC BY-NC-SA 4.0",
+  Email: "letterbox@maitrucart.com",
+  DigitalCommission: "https://artistree.io/maitruc",
+  Bio:
+    "Mai Trúc is a Vietnamese artist who was born and raised in a sea town. Before pursuing art full-time in 2025, she worked in the engineering field. Her works span multiple genres, with a special fondness for close-up portraits, seascapes, and botanicals.",
+  Statement:
+    "Art-making to me is a way to pay homage to my existence. I believe that I am all the things that I have experienced, whether it is a person, a place, a moment, a reverie, a story, a rock, a tree, or a dead leaf. Making art out of those fragments is to preserve them—to turn vague images in my mind into physical items that can be held and touched. I paint primarily with sumi on paper, finding that maintaining balance between expressive brushwork and precise detail makes me feel deeply grounded and present.",
 };
 
 export default Data;
